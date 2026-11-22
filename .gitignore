@@ -346,3 +346,15 @@
 !Documents/Projects/ESP32-P4/sound/main/main.c
 !Documents/Projects/ESP32-P4/sound/main/font_8x16.c
 !Documents/Projects/ESP32-P4/sound/main/font_8x16.h
+
+# --- ESP32-P4 Voice app (Documents/Projects/ESP32-P4/voice) ---
+!Documents/Projects/ESP32-P4/voice/
+!Documents/Projects/ESP32-P4/voice/CMakeLists.txt
+!Documents/Projects/ESP32-P4/voice/partitions.csv
+!Documents/Projects/ESP32-P4/voice/sdkconfig.defaults
+!Documents/Projects/ESP32-P4/voice/main/
+!Documents/Projects/ESP32-P4/voice/main/CMakeLists.txt
+!Documents/Projects/ESP32-P4/voice/main/idf_component.yml
+!Documents/Projects/ESP32-P4/voice/main/main.c
+!Documents/Projects/ESP32-P4/voice/main/font_8x16.c
+!Documents/Projects/ESP32-P4/voice/main/font_8x16.h
