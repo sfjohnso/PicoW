@@ -358,3 +358,8 @@
 !Documents/Projects/ESP32-P4/voice/main/main.c
 !Documents/Projects/ESP32-P4/voice/main/font_8x16.c
 !Documents/Projects/ESP32-P4/voice/main/font_8x16.h
+
+# Desktop photo-info right-click menu
+!tools/photo_info.pyw
+!tools/photo_info_menu.reg
+!tools/photo_info_README.txt

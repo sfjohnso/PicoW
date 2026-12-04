@@ -1,0 +1,8 @@
+Windows Registry Editor Version 5.00
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Classes\Directory\Background\shell\PhotoInfo]
+@="Photo info (date and location)"
+"Icon"="imageres.dll,-68"
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Classes\Directory\Background\shell\PhotoInfo\command]
+@="\"C:\\Users\\Steve\\AppData\\Local\\Programs\\Python\\Python310\\pythonw.exe\" \"C:\\Users\\Steve\\tools\\photo_info.pyw\""
